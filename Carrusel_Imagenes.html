@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Carrusel solo con HTML y CSS</title>
+<style>
+  .carrusel {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    border: 2px solid #ccc;
+    padding: 10px;
+  }
+  .carrusel img {
+    flex: 0 0 100%;
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    scroll-snap-align: start;
+    border-radius: 10px;
+  }
+  /* Opcional: ocultar scrollbar en navegadores WebKit */
+  .carrusel::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+</head>
+<body>
+  <div class="carrusel" tabindex="0">
+    <img src="https://images.unsplash.com/photo-1580501170961-bb0dbf63a6df?auto=format&fit=crop&w=600&q=80" alt="Imagen 1" />
+    <img src="https://images.unsplash.com/photo-1580501170888-80668882ca0c?auto=format&fit=crop&w=600&q=80" alt="Imagen 2" />
+    <img src="https://images.unsplash.com/photo-1572508589584-94d778209dd9?auto=format&fit=crop&w=600&q=80" alt="Imagen 3" />
+  </div>
+</body>
+</html>
